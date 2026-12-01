@@ -1,0 +1,1 @@
+{"engines":{"node":">=22"},"name":"standup-alibi-sprint-20261201","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
