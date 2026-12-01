@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "My cat Mochi walked across my keyboard at 8:59 and joined the standup as me, camera on; she is still in the meeting and I am locked out of my own laptop.";
+  "At 8:40 Pak Dedi's toddler locked me on the balcony with a toy key and waved goodbye; the Wi-Fi reaches out here and the toy key does not.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
